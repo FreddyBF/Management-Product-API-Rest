@@ -69,7 +69,8 @@ Base URL: `/api/v1/products`
 ## 🗂 Estrutura do Projeto
 
 
-```json
+```bash
+
 src/main/java/com.seunome.projeto/
 ├── config/          → Configurações (BeanConfig)
 ├── controllers/     → Controllers REST
