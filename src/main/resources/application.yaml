@@ -1,0 +1,24 @@
+spring:
+  application:
+    name: app
+  datasource:
+    url: jdbc:postgresql://localhost:5433/products
+    username: postgres
+    password: vidapaz0720
+
+  jpa:
+    # Diz ao Hibernate qual "sotaque" de SQL usar (específico para Postgres)
+    database-platform: org.hibernate.dialect.PostgreSQLDialect
+    hibernate:
+      # Define que o Hibernate NÃO deve mexer na estructura do banco ao iniciar
+      ddl-auto: update
+      open-in-view: false,
+
+    properties:
+      hibernate:
+        jdbc.lob.non_contextual_creation: true
+  
+server:
+  port: 8000
+        
+
